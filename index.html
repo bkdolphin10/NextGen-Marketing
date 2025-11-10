@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartReach | AI Marketing Hub</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f4f6f8;
+        color: #333;
+        scroll-behavior: smooth;
+    }
+    header {
+        background: linear-gradient(90deg, #2563eb, #1e40af);
+        color: #fff;
+        text-align: center;
+        padding: 80px 20px;
+    }
+    header h1 {
+        font-size: 3em;
+        margin-bottom: 10px;
+    }
+    header p {
+        font-size: 1.3em;
+        margin-bottom: 20px;
+    }
+    header button {
+        background: #fff;
+        color: #1e40af;
+        border: none;
+        padding: 15px 30px;
+        font-size: 1em;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    header button:hover {
+        background: #f0f0f0;
+    }
+    nav {
+        position: sticky;
+        top: 0;
+        background: #1e3a8a;
+        display: flex;
+        justify-content: center;
+        z-index: 1000;
+    }
+    nav a {
+        color: white;
+        padding: 15px 25px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    nav a:hover {
+        background: #2563eb;
+    }
+    section {
+        padding: 60px 20px;
+        max-width: 1200px;
+        margin: auto;
+    }
+    section h2 {
+        text-align: center;
+        margin-bottom: 40px;
+        font-size: 2.2em;
+        color: #1e3a8a;
+    }
+    .grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        justify-content: center;
+    }
+    .card {
+        background: #fff;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        flex: 1 1 300px;
+        max-width: 350px;
+        text-align: center;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+    }
+    .card h3 {
+        margin-bottom: 15px;
+        color: #1e3a8a;
+    }
+    .card p {
+        color: #555;
+    }
+    form {
+        max-width: 500px;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+    }
+    input, textarea {
+        padding: 12px;
+        margin-bottom: 15px;
+        border-radius: 10px;
+        border: 1px solid #ccc;
+        font-size: 1em;
+    }
+    button.submit-btn {
+        background: #2563eb;
+        color: white;
+        border: none;
+        padding: 15px;
+        border-radius: 10px;
+        font-size: 1em;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    button.submit-btn:hover {
+        background: #1e40af;
+    }
+    footer {
+        background: #1e3a8a;
+        color: white;
+        text-align: center;
+        padding: 30px 20px;
+    }
+    @media (max-width: 768px) {
+        .grid {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>SmartReach</h1>
+    <p>Empowering small businesses with AI-powered marketing solutions</p>
+    <button onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">Get Started</button>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#demo">Demo</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About SmartReach</h2>
+    <p>SmartReach is a nonprofit passion project founded by Brady Kotler. Our mission is to help students and small businesses leverage AI tools to create effective marketing campaigns. From social media posts to marketing templates, SmartReach simplifies digital marketing for everyone.</p>
+</section>
+
+<section id="features">
+    <h2>Our Features</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>AI Content Generator</h3>
+            <p>Create engaging social media posts, ads, and newsletters with AI suggestions.</p>
+        </div>
+        <div class="card">
+            <h3>Marketing Templates</h3>
+            <p>Free templates for emails, graphics, and campaigns to save time and effort.</p>
+        </div>
+        <div class="card">
+            <h3>Step-by-Step Guides</h3>
+            <p>Learn how to plan campaigns, track results, and grow your online presence.</p>
+        </div>
+        <div class="card">
+            <h3>Analytics Tips</h3>
+            <p>Simple advice on how to measure engagement and optimize marketing results.</p>
+        </div>
+    </div>
+</section>
+
+<section id="demo">
+    <h2>Interactive Demo</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Try a Sample AI Post</h3>
+            <p>Click <a href="#" target="_blank">here</a> to see a demo of AI-generated content.</p>
+        </div>
+        <div class="card">
+            <h3>Free Templates</h3>
+            <p>Download ready-to-use marketing templates. <a href="#" target="_blank">Get Templates</a></p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Brady</h2>
+    <p>Have questions or ideas? Reach out below:</p>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message" required></textarea>
+        <button class="submit-btn" type="submit">Submit</button>
+    </form>
+</section>
+
+<footer>
+    &copy; 2025 SmartReach | Created by Brady Kotler
+</footer>
+
+</body>
+</html>
